@@ -4,3 +4,4 @@ alert(typeof str);
 let num = Number(str);
 
 alert(typeof num);
+ввввввава
